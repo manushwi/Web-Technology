@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+    <student>
+        <roll_number>21001</roll_number>
+        <name>Aarav Sharma</name>
+        <branch>Computer Science &amp; Engineering</branch>
+        <semester>5</semester>
+        <email>aarav.sharma@rkgit.edu.in</email>
+    </student>
+    <student>
+        <roll_number>21002</roll_number>
+        <name>Priya Verma</name>
+        <branch>Information Technology</branch>
+        <semester>5</semester>
+        <email>priya.verma@rkgit.edu.in</email>
+    </student>
+    <student>
+        <roll_number>21003</roll_number>
+        <name>Rohan Gupta</name>
+        <branch>Artificial Intelligence &amp; ML</branch>
+        <semester>5</semester>
+        <email>rohan.gupta@rkgit.edu.in</email>
+    </student>
+    <student>
+        <roll_number>21004</roll_number>
+        <name>Sneha Patel</name>
+        <branch>Electronics &amp; Communication</branch>
+        <semester>5</semester>
+        <email>sneha.patel@rkgit.edu.in</email>
+    </student>
+    <student>
+        <roll_number>21005</roll_number>
+        <name>Kabir Singh</name>
+        <branch>Mechanical Engineering</branch>
+        <semester>5</semester>
+        <email>kabir.singh@rkgit.edu.in</email>
+    </student>
+</students>
