@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Password Validation</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+  }
+  input {
+    padding: 5px;
+    width: 250px;
+  }
+  button {
+    padding: 5px 10px;
+  }
+  #message {
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  ul {
+    color: #555;
+  }
+  .valid { color: green; }
+  .invalid { color: red; }
+</style>
+</head>
+<body>
+  <h2>Password Validation</h2>
+  <input type="password" id="password" placeholder="Enter your password">
+  <button onclick="validatePassword()">Validate</button>
+  <div id="message"></div>
+
+  <p>Password must contain:</p>
+  <ul>
+    <li>At least 8 characters</li>
+    <li>At least one uppercase letter (A-Z)</li>
+    <li>At least one lowercase letter (a-z)</li>
+    <li>At least one digit (0-9)</li>
+    <li>At least one special character (!@#$%^&amp;*(),.?":{}|&lt;&gt;)</li>
+  </ul>
+
+  <script>
+    function validatePassword() {
+      var password = document.getElementById("password").value;
+      var message = document.getElementById("message");
+      var errors = [];
+
+      if (password.length < 8) {
+        errors.push("at least 8 characters");
+      }
+      if (!/[A-Z]/.test(password)) {
+        errors.push("one uppercase letter");
+      }
+      if (!/[a-z]/.test(password)) {
+        errors.push("one lowercase letter");
+      }
+      if (!/[0-9]/.test(password)) {
+        errors.push("one digit");
+      }
+      if (!/[!@#$%^&*(),.?":{}|<>]/.test(password)) {
+        errors.push("one special character");
+      }
+
+      if (errors.length === 0) {
+        message.textContent = "Password is valid!";
+        message.className = "valid";
+      } else {
+        message.textContent = "Password must contain: " + errors.join(", ") + ".";
+        message.className = "invalid";
+      }
+    }
+  </script>
+</body>
+</html>

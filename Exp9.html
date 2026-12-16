@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Radio Buttons</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+  }
+  label {
+    margin-right: 15px;
+  }
+  #result {
+    margin-top: 15px;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+  <h2>Select Your Favourite Language</h2>
+
+  <form id="myForm">
+    <label><input type="radio" name="language" value="JavaScript"> JavaScript</label>
+    <label><input type="radio" name="language" value="Python"> Python</label>
+    <label><input type="radio" name="language" value="Java"> Java</label>
+    <label><input type="radio" name="language" value="C++"> C++</label>
+  </form>
+
+  <br>
+  <button onclick="showSelection()">Show Selection</button>
+
+  <div id="result"></div>
+
+  <script>
+    function showSelection() {
+      var options = document.getElementsByName("language");
+      var selected = "";
+
+      for (var i = 0; i < options.length; i++) {
+        if (options[i].checked) {
+          selected = options[i].value;
+          break;
+        }
+      }
+
+      var result = document.getElementById("result");
+      if (selected === "") {
+        result.textContent = "Please select a language.";
+      } else {
+        result.textContent = "You selected: " + selected;
+      }
+    }
+  </script>
+</body>
+</html>
